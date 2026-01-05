@@ -67,5 +67,5 @@ uart1:
   baud: 1000000
   mode: 8N1
 uart_channel1:
-  report_interval_ms: 100
+  report_interval_ms: 200
   uart_num: 1
