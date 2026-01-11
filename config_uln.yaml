@@ -38,8 +38,8 @@ axes:
       limit_all_pin: NO_PIN
   z:
     steps_per_mm: 108
-    max_rate_mm_per_min: 1500
-    acceleration_mm_per_sec2: 80
+    max_rate_mm_per_min: 1800
+    acceleration_mm_per_sec2: 100
     max_travel_mm: 100
     motor0:
       unipolar:
