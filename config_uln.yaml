@@ -1,4 +1,4 @@
-name: FluidNC ULN2003 Config
+name: Pinkograph Config
 board: ESP32
 stepping:
   engine: RMT
@@ -59,6 +59,7 @@ spi:
 sdcard:
   card_detect_pin: NO_PIN
   cs_pin: gpio.5
+  frequency_hz: 8000000
 uart1:
   txd_pin: gpio.0
   rxd_pin: gpio.15
