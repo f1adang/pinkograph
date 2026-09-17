@@ -61,7 +61,7 @@ sdcard:
   cs_pin: gpio.5
   frequency_hz: 8000000
 uart1:
-  txd_pin: gpio.0
+  txd_pin: gpio.2
   rxd_pin: gpio.15
   rts_pin: NO_PIN
   cts_pin: NO_PIN
