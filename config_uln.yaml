@@ -24,7 +24,7 @@ axes:
       limit_all_pin: NO_PIN
   y:
     steps_per_mm: 93
-    max_rate_mm_per_min: 2000
+    max_rate_mm_per_min: 2100
     acceleration_mm_per_sec2: 100
     max_travel_mm: 200
     motor0:
