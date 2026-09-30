@@ -10,7 +10,7 @@ axes:
   shared_stepper_disable_pin: NO_PIN
   x:
     steps_per_mm: 93
-    max_rate_mm_per_min: 2000
+    max_rate_mm_per_min: 2100
     acceleration_mm_per_sec2: 100
     max_travel_mm: 200
     motor0:
@@ -39,7 +39,7 @@ axes:
   z:
     steps_per_mm: 108
     max_rate_mm_per_min: 1800
-    acceleration_mm_per_sec2: 90
+    acceleration_mm_per_sec2: 100
     max_travel_mm: 100
     motor0:
       unipolar:
